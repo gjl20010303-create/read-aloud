@@ -1,0 +1,31 @@
+{
+  "lessonId": "m2u2",
+  "title": "A beautiful butterfly",
+  "items": [
+    { "id": 1, "text": "This is an egg.", "voice": "female" },
+    { "id": 2, "text": "It is small and white.", "voice": "female" },
+    { "id": 3, "text": "It was a white egg.", "voice": "female" },
+    { "id": 4, "text": "Now it is a green caterpillar.", "voice": "female" },
+    { "id": 5, "text": "It has many legs.", "voice": "female" },
+    { "id": 6, "text": "It likes eating leaves.", "voice": "female" },
+    { "id": 7, "text": "It was a green caterpillar.", "voice": "female" },
+    { "id": 8, "text": "Now it is a brown cocoon.", "voice": "female" },
+    { "id": 9, "text": "It was a brown cocoon.", "voice": "female" },
+    { "id": 10, "text": "Now it is a beautiful blue butterfly.", "voice": "female" },
+    { "id": 11, "text": "It can fly.", "voice": "female" }
+  ],
+  "words": [
+    { "id": "w_egg", "text": "egg", "voice": "female" },
+    { "id": "w_small", "text": "small", "voice": "female" },
+    { "id": "w_white", "text": "white", "voice": "female" },
+    { "id": "w_green", "text": "green", "voice": "female" },
+    { "id": "w_caterpillar", "text": "caterpillar", "voice": "female" },
+    { "id": "w_legs", "text": "legs", "voice": "female" },
+    { "id": "w_eating", "text": "eating", "voice": "female" },
+    { "id": "w_leaves", "text": "leaves", "voice": "female" },
+    { "id": "w_brown", "text": "brown", "voice": "female" },
+    { "id": "w_cocoon", "text": "cocoon", "voice": "female" },
+    { "id": "w_beautiful", "text": "beautiful", "voice": "female" },
+    { "id": "w_butterfly", "text": "butterfly", "voice": "female" }
+  ]
+}

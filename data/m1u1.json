@@ -1,0 +1,83 @@
+{
+  "lessonId": "m1u1",
+  "title": "When's your birthday?",
+  "items": [
+    {
+      "id": 1,
+      "speaker": "Narrator",
+      "text": "When's your birthday?",
+      "voice": "male"
+    },
+    {
+      "id": 2,
+      "speaker": "Peter",
+      "text": "Hi, Danny. Can you come to my birthday party?",
+      "voice": "male"
+    },
+    {
+      "id": 3,
+      "speaker": "Danny",
+      "text": "Sure. When is it?",
+      "voice": "male"
+    },
+    {
+      "id": 4,
+      "speaker": "Peter",
+      "text": "It's on the 19th of September. It's on Sunday.",
+      "voice": "male"
+    },
+    {
+      "id": 5,
+      "speaker": "Danny",
+      "text": "I see. What time does the party begin?",
+      "voice": "male"
+    },
+    {
+      "id": 6,
+      "speaker": "Peter",
+      "text": "It begins at two o'clock in the afternoon.",
+      "voice": "male"
+    },
+    {
+      "id": 7,
+      "speaker": "Danny",
+      "text": "OK. Can you bring or wear some orange things to the party?",
+      "voice": "male"
+    },
+    {
+      "id": 8,
+      "speaker": "Peter",
+      "text": "It's an 'orange' party. Orange is my favourite colour.",
+      "voice": "male"
+    },
+    {
+      "id": 9,
+      "speaker": "Danny",
+      "text": "An 'orange' party? That sounds interesting. I can't wait!",
+      "voice": "male"
+    }
+  ],
+  "words": [
+    {
+      "id": "w001",
+      "text": "nineteen",
+      "display": "19",
+      "voice": "male"
+    },
+    {
+      "id": "w002",
+      "text": "September",
+      "voice": "male"
+    },
+    {
+      "id": "w003",
+      "text": "sounds",
+      "voice": "male"
+    },
+    {
+      "id": "w004",
+      "text": "interesting",
+      "voice": "male"
+    }
+  ]
+}
